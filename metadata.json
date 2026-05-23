@@ -1,0 +1,6 @@
+{
+  "name": "ZabanDaan",
+  "description": "Multi-source language learning app for Urdu, Balochi, Sindhi, Pashto, and Punjabi Shahmukhi speakers to learn 30 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
